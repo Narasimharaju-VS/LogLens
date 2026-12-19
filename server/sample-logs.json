@@ -1,0 +1,20 @@
+[
+  {
+    "level": "INFO",
+    "service": "auth-service",
+    "message": "User logged in successfully",
+    "timestamp": "2026-12-19T08:30:00Z"
+  },
+  {
+    "level": "ERROR",
+    "service": "payment-service",
+    "message": "Payment processing failed",
+    "timestamp": "2026-12-19T08:35:00Z"
+  },
+  {
+    "level": "WARN",
+    "service": "notification-service",
+    "message": "Email delivery delayed",
+    "timestamp": "2026-12-19T08:40:00Z"
+  }
+]
