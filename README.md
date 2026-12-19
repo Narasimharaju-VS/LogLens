@@ -76,8 +76,7 @@ Screenshots of the LogLens dashboard and application functionality are available
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd LogLens
+git clone https://github.com/Narasimharaju-VS/LogLens.git
 ```
 
 ### 2. Configure the backend
